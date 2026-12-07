@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Gestión de productos</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 40px;
+            background: #f4f4f4;
+        }
+
+        form, table {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+
+        input {
+            padding: 10px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background: #333;
+            color: white;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Tutorial Thymeleaf</h1>
+	
+	<br>
+	
+	<nav id="navbar">
+
+		<a th:href="@{/}">Inicio WEB</a>
+		<a th:href="@{/Thymeleaf}">Tutorial Thymeleaf</a>
+		    
+	</nav>
+	
+	<br><br>
+
+    <h2>Contenidos:</h2>
+	
+		<!-- Mostrar vars from HomeController Model -->
+			<h3 th:text="'Hi ' + ${singerName}">
+			Hi usuario
+			</h3>
+		<!-- Mostrar vars from HomeController Model -->
+		
+		
+		<!-- Mostrar vars from HomeController Model -->
+			<p th:if="${singerAge >= 50}">
+				Eres mayor de edad
+			</p>			
+		<!-- Mostrar vars from HomeController Model -->
+		
+	
+
+</body>
+
+</html>

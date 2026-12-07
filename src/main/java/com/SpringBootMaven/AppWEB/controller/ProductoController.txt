@@ -1,0 +1,19 @@
+        NAVEGADOR
+            |
+            |
+        index.html
+            |
+            | POST /guardar
+            |
+            v
+   ProductoController
+            |
+            |
+      ProductoRepository
+            |
+            |
+         JPA
+            |
+            |
+          MYSQL
+          

@@ -1,0 +1,81 @@
+# Descargar dependencias
+mvn clean install
+
+# Limpiar proyecto
+mvn clean
+
+# Compilar proyecto
+mvn compile
+
+# Ejecutar Spring Boot
+mvn spring-boot:run
+
+# Limpiar y compilar
+mvn clean package
+
+# Construir jar y ejecutarlo
+mvn package
+java -jar target/AppWEB-0.0.1-SNAPSHOT.jar
+
+
+
+# Config application.properties MySQL local
+
+	spring.application.name=AppWEB
+	
+	# BBDD
+	# Nombre de la aplicaci�n
+	spring.application.name=AppWEB
+	
+	# Configuraci�n de MySQL
+	spring.datasource.url=jdbc:mysql://localhost:3306/appweb
+	spring.datasource.username=admin
+	spring.datasource.password=1234567
+	
+	# Driver MySQL
+	spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+	
+	# Configuraci�n JPA / Hibernate
+	spring.jpa.hibernate.ddl-auto=update
+	spring.jpa.show-sql=true
+	spring.jpa.properties.hibernate.format_sql=true
+
+
+
+# Config application.properties MySQL docker
+
+	# Esta configuración permite que la aplicación utilice los valores del entorno Docker cuando existan y, si no, los valores locales indicados después de los dos puntos.
+	
+	spring.application.name=AppWEB
+	
+	server.port=${PORT:8080}
+	
+	spring.datasource.url=${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/appweb}
+	spring.datasource.username=${SPRING_DATASOURCE_USERNAME:root}
+	spring.datasource.password=${SPRING_DATASOURCE_PASSWORD:root}
+	spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+	
+	spring.jpa.hibernate.ddl-auto=update
+	
+	spring.jpa.show-sql=true
+
+
+
+# Config application.properties MySQL CRUD
+	
+	spring.application.name=appweb
+	
+	spring.datasource.url=jdbc:mysql://localhost:3306/appweb
+	
+	spring.datasource.username=root
+	spring.datasource.password=TU_PASSWORD
+	
+	spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+	
+	spring.jpa.hibernate.ddl-auto=update
+	
+	spring.jpa.show-sql=true
+	
+	spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+	
+	server.port=8080

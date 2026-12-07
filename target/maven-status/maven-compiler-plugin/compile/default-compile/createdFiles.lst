@@ -1,0 +1,5 @@
+com/SpringBootMaven/AppWEB/controller/HomeController.class
+com/SpringBootMaven/AppWEB/controller/ProductoController.class
+com/SpringBootMaven/AppWEB/Repository/ProductoRepository.class
+com/SpringBootMaven/AppWEB/AppWebApplication.class
+com/SpringBootMaven/AppWEB/model/Producto.class
